@@ -1,0 +1,23 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Screenshots help. Please do not post your App Key or App Secret.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Widget and Windows version
+      placeholder: 1.1.0, Windows 11 24H2
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: How does the data arrive?
+      options: [Bluetooth, Wi-Fi with Qingping keys, Both, Not sure]
